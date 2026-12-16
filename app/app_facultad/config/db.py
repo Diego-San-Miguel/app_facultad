@@ -22,4 +22,7 @@ def inicializar_base_de_datos():
     """
     # SQLModel es inteligente: detecta qué falta y lo añade sin hacer DROP
     SQLModel.metadata.create_all(engine)
+
 # Configurado en local
+
+# Configurado en remoto
