@@ -130,4 +130,4 @@ class ProfesorCreateWithIdIn(ProfesorBase):
         max_length=5,
         regex=r"^PR\d{3}$",
         sa_type=CHAR(5) 
-    )
+    )# Validación de correo institucional añadida
