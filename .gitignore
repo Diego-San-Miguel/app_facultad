@@ -1,0 +1,12 @@
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*.class
+
+# Entornos virtuales y variables de entorno
+venv/
+.env
+
+# Bases de datos locales (si aplica en config/db.py)
+*.sqlite3
+*.db
